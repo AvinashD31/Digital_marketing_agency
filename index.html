@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sector91 — Next-gen digital marketing agency. We turn attention into obsession. Creative-first, AI-powered, culture-aware marketing for modern brands.">
+    <meta name="keywords"
+        content="digital marketing, social media, branding, SEO, content creation, AI automation, performance ads">
+    <title>Sector91 — We Turn Attention Into Obsession</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-text">Sector 91</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Floating Gradient Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="Assets/Brand_logo_cropped.png" alt="Sector91" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Work</a>
+                <a href="#testimonials" class="nav-link">Clients</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#" class="nav-cta-btn open-modal-btn">Let's Talk →</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span> Next-Gen Creative Agency
+            </div>
+            <h1 class="hero-title reveal-up">
+                We Turn <span class="gradient-text">Attention</span><br>
+                Into <span class="gradient-text-alt">Obsession.</span>
+            </h1>
+            <p class="hero-sub reveal-up">
+                Creative-first. AI-powered. Culture-obsessed.<br>
+                We build brands that break the internet.
+            </p>
+            <div class="hero-ctas reveal-up">
+                <a href="#" class="btn btn-primary open-modal-btn">
+                    <span>Book a Strategy Call</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#portfolio" class="btn btn-secondary">
+                    <span>See Our Work</span>
+                </a>
+            </div>
+            <div class="hero-stats reveal-up">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Brands Scaled</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span><span class="stat-suffix">L+</span>
+                    <span class="stat-label">Revenue Generated</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="200">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Avg. ROAS</span>
+                </div>
+            </div>
+        </div>
+        <!-- Social proof ticker -->
+        <div class="ticker-wrap">
+            <div class="ticker">
+                <span>★ SOCIAL MEDIA</span><span>★ PERFORMANCE ADS</span><span>★ BRANDING</span><span>★
+                    CONTENT</span><span>★ SEO</span><span>★ AI AUTOMATION</span><span>★ WEB DESIGN</span><span>★
+                    INFLUENCER MARKETING</span>
+                <span>★ SOCIAL MEDIA</span><span>★ PERFORMANCE ADS</span><span>★ BRANDING</span><span>★
+                    CONTENT</span><span>★ SEO</span><span>★ AI AUTOMATION</span><span>★ WEB DESIGN</span><span>★
+                    INFLUENCER MARKETING</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-label reveal-up"><span>01</span> Who We Are</div>
+            <div class="about-grid">
+                <div class="about-left reveal-up">
+                    <h2 class="section-title">We're not your<br><span class="gradient-text">typical agency.</span></h2>
+                    <p class="about-text">Born in the age of algorithms and attention wars. We don't just market — we
+                        engineer cultural moments. Part creative studio, part growth lab, part AI workshop.</p>
+                    <p class="about-text">We speak the internet's language because we grew up on it.</p>
+                </div>
+                <div class="about-right reveal-up">
+                    <div class="about-cards">
+                        <div class="about-card">
+                            <div class="about-card-icon">⚡</div>
+                            <h3>Fast-Moving</h3>
+                            <p>Ship in days, not months. Speed is our superpower.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">🧠</div>
+                            <h3>AI-Powered</h3>
+                            <p>We use AI to 10x creative output and find hidden opportunities.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">📊</div>
+                            <h3>Data-Driven</h3>
+                            <p>Every decision backed by real numbers. No guesswork.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">🎨</div>
+                            <h3>Creative-First</h3>
+                            <p>Thumb-stopping content that makes people feel something.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-label reveal-up"><span>02</span> What We Do</div>
+            <h2 class="section-title reveal-up">Services that<br><span class="gradient-text-alt">hit different.</span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card reveal-up" data-service="social">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M17 2H7a5 5 0 00-5 5v10a5 5 0 005 5h10a5 5 0 005-5V7a5 5 0 00-5-5z" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="18" cy="6" r="1" />
+                        </svg>
+                    </div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Viral-ready strategies that own the feed.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="ads">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 20V10M18 20V4M6 20v-4" />
+                        </svg>
+                    </div>
+                    <h3>Performance Ads</h3>
+                    <p>Meta, Google, TikTok — we print ROAS.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="brand">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Identities that slap. From logo to full brand world.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="content">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M14.5 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V7.5L14.5 2z" />
+                            <path d="M14 2v6h6" />
+                        </svg>
+                    </div>
+                    <h3>Content Creation</h3>
+                    <p>Scroll-stopping visuals & copy that converts.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="video">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                            <path d="M10 9l5 3-5 3V9z" />
+                        </svg>
+                    </div>
+                    <h3>Short Form Video</h3>
+                    <p>Reels, TikToks, Shorts — engineered to go viral.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="seo">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="M21 21l-4.35-4.35" />
+                        </svg>
+                    </div>
+                    <h3>SEO</h3>
+                    <p>Page one domination. Organic traffic on autopilot.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="influencer">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Influencer Marketing</h3>
+                    <p>Strategic creator collabs that move needles.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="ai">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M12 2a4 4 0 014 4v1a1 1 0 001 1h1a4 4 0 010 8h-1a1 1 0 00-1 1v1a4 4 0 01-8 0v-1a1 1 0 00-1-1H6a4 4 0 010-8h1a1 1 0 001-1V6a4 4 0 014-4z" />
+                        </svg>
+                    </div>
+                    <h3>AI Automation</h3>
+                    <p>Workflows, chatbots, and systems that scale you.</p>
+                </div>
+                <div class="service-card reveal-up" data-service="web">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Sites that convert visitors into customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-label reveal-up"><span>03</span> Our Work</div>
+            <h2 class="section-title reveal-up">Results that<br><span class="gradient-text">speak volumes.</span></h2>
+            <div class="bento-grid">
+                <div class="bento-item bento-large reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">Social Media</span>
+                        <h3>Fitness Brand Launch</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">340%</span><span
+                                    class="metric-label">Engagement ↑</span></div>
+                            <div class="metric"><span class="metric-val">50K</span><span class="metric-label">Followers
+                                    in 90 days</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_fitness.png" alt="Fitness Brand Launch"></div>
+                </div>
+                <div class="bento-item bento-medium reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">Performance Ads</span>
+                        <h3>E-commerce Scale</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">5.2x</span><span
+                                    class="metric-label">ROAS</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_ecommerce.png" alt="E-commerce Scale"></div>
+                </div>
+                <div class="bento-item bento-medium reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">Branding</span>
+                        <h3>Healthcare Rebrand</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">200%</span><span class="metric-label">Lead Gen
+                                    ↑</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_healthcare.png" alt="Healthcare Rebrand"></div>
+                </div>
+                <div class="bento-item bento-wide reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">Content + Ads</span>
+                        <h3>Viral Campaign — 2M+ Views</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">2M+</span><span
+                                    class="metric-label">Views</span></div>
+                            <div class="metric"><span class="metric-val">85K</span><span class="metric-label">New
+                                    Followers</span></div>
+                            <div class="metric"><span class="metric-val">12x</span><span
+                                    class="metric-label">Revenue</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_viral.png" alt="Viral Campaign"></div>
+                </div>
+                <div class="bento-item bento-small reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">SEO</span>
+                        <h3>Page 1 in 60 Days</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">1st</span><span class="metric-label">Page
+                                    Rank</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_seo.png" alt="SEO Ranking"></div>
+                </div>
+                <div class="bento-item bento-small reveal-up">
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-tag">AI Automation</span>
+                        <h3>40hrs/week Saved</h3>
+                        <div class="bento-metrics">
+                            <div class="metric"><span class="metric-val">40h</span><span class="metric-label">Weekly
+                                    Saved</span></div>
+                        </div>
+                    </div>
+                    <div class="bento-bg"><img src="Assets/portfolio_ai.png" alt="AI Automation"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="proof-grid reveal-up">
+                <div class="proof-item">
+                    <div class="proof-icon">🌍</div>
+                    <h3>Trusted by Brands in the USA & Australia</h3>
+                    <p>International reach, local precision.</p>
+                </div>
+                <div class="proof-item">
+                    <div class="proof-icon">📈</div>
+                    <h3>Performance-Focused Agency</h3>
+                    <p>Every dollar tracked. Every result measured.</p>
+                </div>
+                <div class="proof-item">
+                    <div class="proof-icon">🚀</div>
+                    <h3>Creative-Led Growth Marketing</h3>
+                    <p>Where art meets algorithms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-label reveal-up"><span>04</span> Client Love</div>
+            <h2 class="section-title reveal-up">What our clients<br><span class="gradient-text-alt">are saying.</span>
+            </h2>
+            <div class="testimonial-grid reveal-up">
+                <div class="testimonial-card">
+                    <div class="testimonial-glow"></div>
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Sector91 helped us modernize our online presence and generate a steady
+                        stream of qualified leads. Their strategy and execution were incredibly smooth.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EG</div>
+                        <div class="author-info">
+                            <h4>Ekta G</h4>
+                            <span>Healthcare Industry • USA</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-glow"></div>
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Their content strategy and paid campaigns gave our fitness brand a major
+                        visibility boost. The creative quality was exactly what we needed.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DR</div>
+                        <div class="author-info">
+                            <h4>Daniel Reed</h4>
+                            <span>Fitness Brand • Australia</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-label reveal-up"><span>05</span> How We Work</div>
+            <h2 class="section-title reveal-up">Our proven<br><span class="gradient-text">process.</span></h2>
+            <div class="process-timeline">
+                <div class="process-line"></div>
+                <div class="process-step reveal-up" data-step="01">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discover</h3>
+                        <p>Deep-dive into your brand, audience, and market. We find the gaps your competitors miss.</p>
+                    </div>
+                    <div class="step-icon">🔍</div>
+                </div>
+                <div class="process-step reveal-up" data-step="02">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Strategize</h3>
+                        <p>Build a data-backed playbook tailored to your goals. No cookie-cutter templates.</p>
+                    </div>
+                    <div class="step-icon">🎯</div>
+                </div>
+                <div class="process-step reveal-up" data-step="03">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Create</h3>
+                        <p>Deploy thumb-stopping content and precision-targeted campaigns across every channel.</p>
+                    </div>
+                    <div class="step-icon">🎨</div>
+                </div>
+                <div class="process-step reveal-up" data-step="04">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Scale</h3>
+                        <p>Optimize, automate, and amplify what works. Growth on repeat.</p>
+                    </div>
+                    <div class="step-icon">🚀</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg-glow"></div>
+        <div class="container">
+            <div class="cta-content reveal-up">
+                <h2 class="cta-title">Ready to break<br>the <span class="gradient-text-alt">internet?</span></h2>
+                <p class="cta-text">Your competitors are already investing in their brand. The longer you wait, the
+                    further behind you fall. Let's build something unforgettable.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large open-modal-btn">
+                        <span>Book a Strategy Call</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+                <p class="cta-note">Free strategy session • No commitment • Results guaranteed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="Assets/Brand_logo_cropped.png" alt="Sector91" class="logo-img">
+                    </a>
+                    <p>Next-gen marketing for next-gen brands.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigate</h4>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Work</a>
+                    <a href="#testimonials">Clients</a>
+                    <a href="#process">Process</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <a href="mailto:sector.91sec@gmail.com">sector.91sec@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sector 91. All rights reserved.</p>
+                <p>Designed with obsession.</p>
+            </div>
+        </div>
+        <div class="footer-glow"></div>
+    </footer>
+
+    <!-- LEAD MODAL -->
+    <div class="modal-overlay" id="leadModal">
+        <div class="modal-container">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="modal-header">
+                <h2>Let's Break The <span class="gradient-text-alt">Internet.</span></h2>
+                <p>Drop your details below and we'll get back to you within 24 hours to schedule your strategy call.</p>
+            </div>
+            <div class="modal-body">
+                <form id="leadForm" class="lead-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Work Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" placeholder="Acme Corp">
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Monthly Marketing Budget</label>
+                        <select id="budget" name="budget">
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="under5k">Under Rs:5,000</option>
+                            <option value="5kto10k">Rs:5,000 -Rs:10,000</option>
+                            <option value="10kto25k">Rs:10,000 -Rs:25,000</option>
+                            <option value="over25k">Rs:25,000+</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitLeadBtn">
+                        <span>Get My Strategy</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </form>
+                <div id="formSuccess" class="form-success hidden">
+                    <div class="success-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                    </div>
+                    <h3>Request Received!</h3>
+                    <p>We'll be in touch shortly to schedule your call.</p>
+                    <button class="btn btn-secondary mt-4" id="closeSuccessBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
